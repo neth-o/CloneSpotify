@@ -1,0 +1,164 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos globais com paleta Short n' Sweet */
+body {
+    background-image: url(assets/wpp.png);
+    background-size: cover;
+}
+
+/* Header com gradiente lavanda e azul */
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #d7b0f9, #afc9e2); /* Lavanda → Azul pastel */
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0px 4px 15px rgba(215, 176, 249, 0.3);
+}
+
+.logo {
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fdeefc; /* Borda rosa clarinha */
+}
+
+.logoHome{
+    width: 45px;
+    border-radius: 50%;
+    padding: 7px;
+    background-color: #afc9e2; /* Azul pastel que você já usava! */
+    object-fit: contain;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+
+.logoHome:hover{
+    background-color: #d7b0f9; /* Lavanda no hover */
+    transform: scale(1.1);
+}
+
+.alinhar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.pesquisa{
+    height: 40px;
+    width: 375px;
+    border-radius: 60px;
+    text-align: center;
+    border: 2px solid #d7b0f9; /* Borda lavanda */
+    background-color: #4a3f5c; /* Roxo médio pra contraste */
+    color: #fdeefc;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.pesquisa:focus{
+    outline: none;
+    border-color: #afc9e2; /* Azul pastel ao focar */
+    background-color: #5a4f6c;
+}
+
+.pesquisa::placeholder{
+    color: #b8a8c9; /* Lavanda desbotada */
+}
+
+.botao{
+    height: 40px;
+    width: 85px;
+    border-radius: 50px;
+    background-color: #afc9e2; /* Azul pastel */
+    color: #896d4a; /* Dourado queimado no texto - mantive o que você tinha! */
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.botao:hover{
+    background-color: #d7b0f9; /* Lavanda no hover */
+    color: #2f2439; /* Escuro no texto */
+    transform: scale(1.05);
+}
+
+/* Títulos das seções */
+h3 {
+    color: #d7b0f9; /* Lavanda doce */
+    font-size: 24px;
+    border-left: 4px solid #d7b0f9;
+    padding-left: 12px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+/* Cards dos álbuns */
+.album-card {
+    background-color: #3d3449; /* Roxo escuro mas não tão pesado */
+    padding: 16px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.album-card:hover {
+    background-color: #4d4459; /* Um tom mais claro */
+    transform: translateY(-8px);
+    border-color: #afc9e2; /* Borda azul pastel */
+    box-shadow: 0px 8px 20px rgba(175, 201, 226, 0.4); /* Sombra azul suave */
+}
+
+.capa-album{
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.capa-album:hover{
+    transform: scale(1.05);
+    border-color: #d7b0f9; /* Borda lavanda */
+    box-shadow: 0px 4px 15px rgba(215, 176, 249, 0.5); /* Sombra lavanda */
+}
+
+.album-titulo {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    color: #fdeefc; /* Rosa clarinho */
+}
+
+.album-ano {
+    font-size: 14px;
+    color: #b8a8c9; /* Lavanda desbotada */
+}
+
+/* Containers de álbuns e EPs */
+.musicas{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.eps{
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
